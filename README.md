@@ -1,0 +1,1 @@
+Sex-Based Disparities in Acute Ischemic Stroke Care Among Patients with Atrial Fibrillation
